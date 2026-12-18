@@ -27,6 +27,10 @@ TEMPLATE = '''class XyntetikDojo < Formula
 
   def install
     ENV.prepend_path "PATH", Formula["python@3.14"].opt_libexec/"bin"
+    # The compiler shim changes the final -O0 that aws-lc requires for its
+    # jitter entropy source. Let Cargo's native builds use Apple's clang.
+    ENV["CC_aarch64_apple_darwin"] = "/usr/bin/clang"
+    ENV["CC_x86_64_apple_darwin"] = "/usr/bin/clang"
     # SwiftPM's own sandbox cannot start inside Homebrew's. The signature is ad hoc:
     # a build must not reach into the user's keychain.
     system "make", "app", "SWIFT_BUILD_FLAGS=--disable-sandbox", "SIGN=-"
