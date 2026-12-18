@@ -30,7 +30,7 @@ brew install joakimpalm-zen/xyntetik/xyntetik-dojo
 xyntetik-dojo    # opens the app
 ```
 
-It builds the app from the tagged source on your Mac, which takes a few minutes, and adds `xyntetik-dojo`, which opens it. Nothing prebuilt is downloaded. You need macOS 14 or later and the Command Line Tools (`xcode-select --install` once); Dojo's own [README](https://github.com/Joakimpalm-Zen/xyntetik-dojo#install) says what it needs to run harnesses.
+It builds the app from the tagged source on your Mac, which takes a few minutes, and adds `xyntetik-dojo`, which opens it. The same formula installs the commands `dojo`, `bocka`, `bocka-relay` and `deshi`. Use `dojo runner --version` to check the bundled controller. The inference engine is installed separately. You need macOS 14 or later and the Command Line Tools (`xcode-select --install` once); Dojo's own [README](https://github.com/Joakimpalm-Zen/xyntetik-dojo#install) says what it needs to run harnesses.
 
 Limits:
 
