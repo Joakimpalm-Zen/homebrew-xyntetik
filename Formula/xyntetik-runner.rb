@@ -7,8 +7,8 @@ class XyntetikRunner < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/Joakimpalm-Zen/xyntetik-runner/releases/download/v1.30.0/runner-macos-arm64.tar.gz"
-      sha256 "0275efc7383b0ba36e52acbe78a03a8d98d2181219527a5900fa0b65aa47b682"
+      url "https://github.com/Joakimpalm-Zen/xyntetik-runner/releases/download/v1.31.0/runner-macos-arm64.tar.gz"
+      sha256 "865a24619b2949a358ae610426a76ae64f36c92dd3ec0358768d8619afb1d663"
     end
   end
 
@@ -16,8 +16,8 @@ class XyntetikRunner < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/Joakimpalm-Zen/xyntetik-runner/releases/download/v1.30.0/runner-linux-x86_64.tar.gz"
-      sha256 "cbe01ea433365023d04370fef6672d10922793d26404ea59eeb7228e3f99cad9"
+      url "https://github.com/Joakimpalm-Zen/xyntetik-runner/releases/download/v1.31.0/runner-linux-x86_64.tar.gz"
+      sha256 "9bd3b488418cf130f724408c6b2803de0c4eb63f94b67fe7c85125022e9e0d4b"
     end
   end
 
