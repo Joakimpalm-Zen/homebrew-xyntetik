@@ -1,8 +1,8 @@
 class XyntetikDojo < Formula
   desc "One window of terminals for agent harnesses, with a bus between them"
   homepage "https://xyntetik.com/dojo/"
-  url "https://github.com/Joakimpalm-Zen/xyntetik-dojo/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "24a6a9003e22ece625a652c5fba6d9ccbfdbc05ea15e45911a1a4ac5e34f05f7"
+  url "https://github.com/Joakimpalm-Zen/xyntetik-dojo/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "327098be4ea96fe8d4200a018be2d8719855e579c8c019a4bf261e14c2b19176"
   license "Apache-2.0"
   head "https://github.com/Joakimpalm-Zen/xyntetik-dojo.git", branch: "main"
 
